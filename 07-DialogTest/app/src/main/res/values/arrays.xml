@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="foods">
+        <item>마라탕</item>
+        <item>김치가츠나베</item>
+        <item>불냉면</item>
+        <item>김치볶음밥</item>
+    </string-array>
+</resources>

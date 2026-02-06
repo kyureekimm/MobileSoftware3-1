@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Change Color" />
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/ctxitem01"
+            android:checked="true"
+            android:title="RED" />
+        <item
+            android:id="@+id/ctxitem02"
+            android:title="GREEN" />
+        <item
+            android:id="@+id/ctxitem03"
+            android:title="BLUE" />
+    </group>
+</menu>
